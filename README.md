@@ -1,3 +1,6 @@
+🔥🔥⭐ FOR A MORE UP TO DATE FIRMWARE VISIT https://github.com/chrisdunnname/esphome-s3-box-3-lvgl ⭐🔥🔥
+Chris has been keeping on top of ESPHome updates and new features, well worth checking out his repo. 🚀
+
 # ESP32-S3-Box3-Custom Firmware
 # The S3 BOX 3  is not just a voice assistant... it can do so much more!! 
 Video demo available [HERE](<https://youtu.be/5W52TOQU_oM>)
